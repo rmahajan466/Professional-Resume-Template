@@ -1,0 +1,173 @@
+%-------------------------
+% Resume in Latex
+% Author : Raghav Mahajan
+% Website: https://my-portfolio-chi-sage-27.vercel.app/
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[pdftex]{hyperref}
+\usepackage{fancyhdr}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.375in}
+\addtolength{\evensidemargin}{-0.375in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+    \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+    \item\small{
+        \textbf{#1}{: #2 \vspace{-2pt}}
+    }
+}
+
+\newcommand{\resumeSubheading}[4]{
+    \vspace{-1pt}\item
+        \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & #2 \\
+        \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+    \textbf{\href{https://my-portfolio-chi-sage-27.vercel.app/}{\Large Raghav Mahajan}} & Email : \href{mailto:raghavmahajan965@gmail.com}{raghavmahajan965@gmail.com}\\
+    \href{https://my-portfolio-chi-sage-27.vercel.app/}{https://my-portfolio-chi-sage-27.vercel.app/} & Mobile : ++91-75663-64655 \\
+    \href{https://github.com/rmahajan466}{https://github.com/rmahajan466} & \href{https://www.linkedin.com/in/raghav-mahajan-jsk777/}{https://www.linkedin.com/in/raghav-mahajan-jsk777/} \\
+\end{tabular*}
+
+
+%-----------EDUCATION-----------------
+\section{Education}
+    \resumeSubHeadingListStart
+        \resumeSubheading
+            {Indian Institute of Technology, Ropar}{Rupnagar, Punjab}
+            {Minor in Artificial Intelligence}{Nov, 2024 -- Present}
+        \resumeSubheading
+            {Parul University}{Vadodara, Gujarat}
+            {Bachelor of Computer Applications;  CGPA: 8.19}{Aug, 2020 -- April, 2025}
+    \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------------
+\section{Experience}
+    \resumeSubHeadingListStart
+
+        \resumeSubheading
+            {Cognizant Technology Solution }{Kolkata, West Bengal}
+            {Analyst Trainee}{June 2025 - July 2025}
+        \resumeItemListStart
+            \resumeItem{Responsibilities}
+                {Served as the Class Representative (CR) for my cohort during training at Cognizant, acting as a liaison between trainees and the training management team to ensure smooth communication, session coordination, and timely issue resolution. Facilitated feedback collection, encouraged team engagement, and supported adherence to professional conduct throughout the training period.}
+        \resumeItemListEnd
+            \resumeSubheading
+                {MaDdy Technologies Pvt. Ltd.}{Pune, Maharastra}
+                {Software Engineer Intern}{Dec 2024 - March 2025}
+        \resumeItemListStart
+            \resumeItem{Responsibilities}
+                {As a Software Engineer Intern at MaDdy Technologies Pvt. Ltd., I focused on building Python-based solutions using Jupyter Notebook, primarily for data science applications. My role involved data analysis, algorithm development, and implementing machine learning models, along with creating an automated dashboard to streamline and monitor unit testing processes.}
+        \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+%-----------Certifications-----------------
+\section{Certifications}
+    \resumeSubHeadingListStart
+        \resumeSubItem{Unlocking the Power of ChatGPT: Maximizing Productivity and Efficiency in Your Daily task}
+            {Successfully completed this course offered by the Faculty of Engineering and Technology under the CCEOL at Parul University.}
+        \resumeSubItem{Full Stack Web Development}
+            {Enrolled in a course by PW Skills that offers comprehensive training in front-end and back-end technologies.}
+%       \resumeSubItem{Crypto Tracker}
+%           {A cryptocurrency tracker built with ReactJS, leveraging the free CoinGecko API to display real-time market data and trends.}
+    \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------------
+\section{Projects}
+    \resumeSubHeadingListStart
+        \resumeSubItem{\href{https://thepushtischool.com/}{The Pushti School}}
+            {An educational website designed and developed on WordPress to showcase available courses and facilitate seamless enrollment for prospective learners.}
+        \resumeSubItem{\href{https://my-portfolio-chi-sage-27.vercel.app/}{My Portfolio}}
+            {A personal portfolio built with ReactJS and TailwindCSS to professionally present my projects, skills, and experience.}
+        \resumeSubItem{\href{https://crypto-tracker-cyan-seven.vercel.app/}{Crypto Tracker}}
+            {A cryptocurrency tracker built with ReactJS, leveraging the free CoinGecko API to display real-time market data and trends.}
+%       \resumeSubItem{Mac Setup}
+%           {Book that gives step by step instructions on setting up developer environment on Mac OS.}
+    \resumeSubHeadingListEnd
+
+%
+%--------SKILLS------------
+\section{Skills}
+    \resumeSubHeadingListStart
+        \item{
+            Python \textbar{}\textbar{} Java \textbar{}\textbar{} C \textbar{}\textbar{} C++ \textbar{}\textbar{} HTML \textbar{}\textbar{} CSS \textbar{}\textbar{} JavaScript \textbar{}\textbar{} TailwindCSS \textbar{}\textbar{} Bootstrap \textbar{}\textbar{} Git \textbar{}\textbar{} MySQL \textbar{}\textbar{} MongoDB \textbar{}\textbar{} ReactJS %\textbar{}\textbar{}
+        }
+    \resumeSubHeadingListEnd
+
+%--------Extra-Curricular------------
+\section{Extra-Curricular}
+    \resumeSubHeadingListStart
+        \item{
+            Actively competed in multiple Martial Arts tournaments at both state and national levels.
+            \begin{itemize}
+            \item Secured a Gold Medal at the 7th State Jeet Kune Do Championship held in Ujjain.
+            \item Achieved Silver Medals at both the National-level Gold Cup Sports Jeet Kune Do Championship in Mandsaur and the 29th National Jeet Kune Do Championship held in Ujjain.
+            \item Runner-up at the 64th National School Games 2018–2019 in Jeet Kune Do (Boys U19) and at the 64th State School Games 2018–2019 in Thai-Boxing (U19).
+        \end{itemize}
+        }
+    \resumeSubHeadingListEnd
+
+%--------Languages------------
+\section{Languages}
+    \resumeSubHeadingListStart
+        \item{
+            English \textbar{}\textbar{} Hindi
+        }
+    \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}

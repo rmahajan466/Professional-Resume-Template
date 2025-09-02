@@ -1,0 +1,234 @@
+%-------------------------
+% Resume in Latex
+% Author : Raghav Mahajan
+% Website: https://my-portfolio-chi-sage-27.vercel.app/
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\usepackage{newtxtext,newtxmath}
+
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+    \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+    \item\small{
+        {#1 \vspace{-2pt}}
+    }
+}
+
+\newcommand{\resumeSubheading}[4]{
+    \vspace{-2pt}\item
+        \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+            \textbf{#1} & #2 \\
+        \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+        \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+        \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+
+\begin{center}
+    \textbf{\Huge \scshape Raghav Mahajan} \\ \vspace{1pt}
+    \small +91-75663-64655 $|$ \href{mailto:raghavmahajan965@gmail.com}{\underline{raghavmahajan965@gmail.com}} $|$ 
+    \href{https://www.linkedin.com/in/raghav-mahajan-jsk777/}{\underline{https://www.linkedin.com/in/raghav-mahajan-jsk777/}} $|$
+    \href{https://github.com/rmahajan466}{\underline{https://github.com/rmahajan466}} $|$
+    \href{https://my-portfolio-chi-sage-27.vercel.app/} {\underline{https://my-portfolio-chi-sage-27.vercel.app/}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+    \resumeSubHeadingListStart
+        \resumeSubheading
+            {Indian Institute of Technology, Ropar}{Rupnagar, Punjab}
+            {Minor in Artificial Intelligence}{2024 -- 2025}
+    \resumeSubheading
+            {Parul Institute of Computer Applications, Parul University}{Vadodara, Gujarat}
+            {Bachelor of Computer Applications \textbar{} 8.19 CGPA}{2022 -- 2025}
+    \resumeSubheading
+            {Center for Distance and Online Learning, Parul University}{Vadodara, Gujarat}
+            {Diploma in Blockchain Technology(Dual Degree) \textbar{} 8.00 CGPA}{2023 -- 2024}
+    \resumeSubHeadingListEnd
+
+%-----------Summary-------------
+\section{Summary}
+    \resumeSubItem{
+        Seeking a challenging technical role to leverage technical and analytical skills in developing innovative software solutions while continually enhancing expertise in programming languages and development tools
+    }
+
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+    \resumeSubHeadingListStart
+
+    \resumeSubheading
+        {Analyst Trainee}{June 2025 -- July 2025}
+        {Cognizant Technology Solution}{Kolkata, West Bengal}
+        \resumeItemListStart
+            \resumeItem{Served as the Class Representative (CR) for my cohort during training at Cognizant}
+            \resumeItem{Acted as a liaison between trainees and the training management team to ensure smooth communication, session coordination, and timely issue resolution}
+            \resumeItem{Facilitated feedback collection, encouraged team engagement, and supported adherence to professional conduct throughout the training period}
+        \resumeItemListEnd
+
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+    \resumeSubheading
+        {Software Engineer Intern}{Dec 2024 - March 2025}
+        {MaDdy Technologies Pvt. Ltd.}{Pune, Maharastra}
+        \resumeItemListStart
+            \resumeItem{Developed Python-based solutions using Jupyter Notebook for data science applications}
+            \resumeItem{Performed data analysis, and implemented ML models like Linear Regression to support data-driven insights}
+            \resumeItem{Built an automated dashboard using Python and ReactJS to streamline testing processes effectively}
+        \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Skills}
+    \begin{itemize}[leftmargin=0.15in, label={}]
+        \small{\item{
+            \textbf{Languages}{: Python, Java, C, C++, HTML, CSS, JavaScript, SQL} \\
+            \textbf{Tools/Frameworks}{: TailwindCSS, Bootstrap, ReactJS, WordPress, Git, MySQL, MongoDB, VS Code, Jupyter Notebook, MS-Excel, Google Sheets} \\
+%     \textbf{Course}{: } \\
+        }}
+    \end{itemize}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+        \resumeProjectHeading
+            {\textbf{\href{https://thepushtischool.com/}{The Pushti School}} $|$ \emph{WordPress}}{}
+            \resumeItemListStart
+                \resumeItem {Developed an engaging educational platform to effectively showcase available courses and enable smooth enrollment for interested learners}
+                \resumeItem{Built a fully responsive WordPress website with intuitive navigation, attractive design elements, and integrated enrollment features}
+                \resumeItem{Enhanced the overall user experience and expanded the institute’s reach to a much broader and more diverse audience}
+            \resumeItemListEnd
+        \resumeProjectHeading
+            {\textbf{\href{https://my-portfolio-chi-sage-27.vercel.app/}{My Portfolio}} $|$ \emph{ReactJS, TailwindCSS, Git, Github, Vercel}}{}
+            \resumeItemListStart
+                \resumeItem{Created a comprehensive personal portfolio to effectively showcase projects, skills, and detailed professional experience}
+                \resumeItem{Developed the website using ReactJS and TailwindCSS with a clean, responsive, and visually appealing design}
+                \resumeItem{Improved personal branding and provided a centralized, easily accessible platform for recruiters and potential collaborators}
+            \resumeItemListEnd
+        \resumeProjectHeading
+            {\textbf{\href{https://crypto-tracker-cyan-seven.vercel.app/}{Crypto Tracker}} $|$ \emph{Coingecko API, ReactJS, TailwindCSS, DaisyUI, Git, Github, Vercel}}{}
+            \resumeItemListStart
+                \resumeItem{Built a functional tool to efficiently track real-time cryptocurrency data, price changes, and overall market trends}
+                \resumeItem{Used ReactJS and seamlessly integrated the free CoinGecko API to fetch, process, and display accurate live data}
+                \resumeItem{Enabled users to stay consistently updated on cryptocurrency prices and trends through an intuitive, user-friendly interface}
+            \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------Certification-----------
+\section{Certification}
+    \resumeSubHeadingListStart
+        \resumeProjectHeading
+            {\textbf{Unlocking the Power of ChatGPT: Maximizing Productivity and Efficiency in Your Daily task} $|$ \emph{Prompt Engineering}}{}
+            \resumeItemListStart
+                \resumeItem{Completed this course offered by the Faculty of Engineering and Technology under the CCEOL at Parul University}
+
+            \resumeItemListEnd
+        \resumeProjectHeading
+            {\textbf{Full Stack Development} $|$ \emph{MongoDB, ReactJS}}{}
+            \resumeItemListStart
+                \resumeItem{Enrolled in a course by PW Skills that offers comprehensive training in front-end and back-end technologies}
+            \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+
+%
+
+
+%-------------------------------------------
+\end{document}
